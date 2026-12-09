@@ -3,7 +3,7 @@ class Solution {
         int ans=0;
         for(int i=0;i<words.length;i++)
         {
-            for(int j=1+i;j<words.length;j++)
+            for(int j=i+1;j<words.length;j++)
             {
                 if(words[j].startsWith(words[i])&&words[j].endsWith(words[i]))
                  ans++;
