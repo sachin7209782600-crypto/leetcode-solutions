@@ -5,8 +5,7 @@ class Solution {
         {
             for(int j=1+i;j<words.length;j++)
             {
-                if(words[j].contains(words[i])
-                &&words[j].startsWith(words[i])
+                if(words[j].startsWith(words[i])
                 &&words[j].endsWith(words[i]))
                 {
                  ans++;
