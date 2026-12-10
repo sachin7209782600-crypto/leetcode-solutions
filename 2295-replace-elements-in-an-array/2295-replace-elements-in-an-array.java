@@ -5,20 +5,12 @@ class Solution {
         {
             wow.put(nums[i],i);
         }
-        for(int i=0;i<operations.length;i++)
-        {
-            if(wow.containsKey(operations[i][0]))
-            {
-                int store=wow.get(operations[i][0]);
-              wow.remove(operations[i][0]);
-              wow.put(operations[i][1],store);
-            }
-        }
-
-        for(int i:wow.keySet())
-        {
-            nums[wow.get(i)] = i;
-        }
+        for(int [] i:operations)
+         {
+           int val=wow.get(i[0]);
+           nums[val]=i[1];
+           wow.put(i[1],val);
+         }
         return nums;
     }
 }
